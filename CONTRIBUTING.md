@@ -5,7 +5,7 @@ LiveSeller uses checkpoint-driven development so three people can build in paral
 ## Branches
 
 - `main` is the stable integration branch.
-- Feature branches should use `codex/<short-description>` or `<owner>/<short-description>`.
+- Branches use `feat/`, `fix/`, `chore/` or `docs/` plus a short description.
 - Keep each PR scoped to one lane, one checkpoint, or one contract change.
 
 ## Before Opening A PR
