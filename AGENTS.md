@@ -4,7 +4,7 @@ These project rules adapt the Karpathy-style guidance from `multica-ai/andrej-ka
 
 ## Engineering Rules
 
-- Think before coding: state assumptions, surface unclear scope, and ask only when repo inspection cannot answer it.
+- Think before coding: state assumptions, look up what is unclear, choose, and keep going.
 - Simplicity first: build the smallest version that satisfies the active checkpoint; do not add speculative abstractions.
 - Surgical changes: touch only files required for the assigned lane or checkpoint; do not refactor unrelated work.
 - Goal-driven execution: every task must define "done" plus verification commands before implementation.
